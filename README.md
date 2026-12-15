@@ -19,6 +19,6 @@
 ## Сборка
 
 ```
-g++ main.cpp *.cpp -o app
+g++ *.cpp -o app
 ./app
 ```
