@@ -24,15 +24,18 @@ int main() {
                 double m, a;
                 cout << "Введите массу m (кг) и ускорение a (м/с^2): ";
                 cin >> m >> a;
-                cout << "Сила F = " << force(m, a) << " Н\n";
+                if (m <= 0)
+                    cout << "Ошибка: масса должна быть больше 0.\n";
+                else
+                    cout << "Сила F = " << force(m, a) << " Н\n";
                 break;
             }
             case 2: {
                 double F, m;
                 cout << "Введите силу F (Н) и массу m (кг): ";
                 cin >> F >> m;
-                if (m == 0)
-                    cout << "Ошибка: масса не может быть равна 0.\n";
+                if (m <= 0)
+                    cout << "Ошибка: масса должна быть больше 0.\n";
                 else
                     cout << "Ускорение a = " << acceleration(F, m) << " м/с^2\n";
                 break;
